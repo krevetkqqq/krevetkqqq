@@ -10,6 +10,12 @@
 
 ## Проекты
 
+- **[iot-botnet-anatomy](https://github.com/krevetkqqq/iot-botnet-anatomy)** — разбор
+  реальной инфраструктуры IoT-ботнета (роутеры, камеры, DVR): 15 963 скомпрометированных
+  устройства, конвейер «скан → брутфорс → доставка → бикон», карта хостинга, IOC, YARA
+  и MITRE-маппинг. Рядом — 18 лабораторий с PoC по CVE из этой кампании
+  ([RU](https://github.com/krevetkqqq/iot-botnet-anatomy) ·
+  [EN](https://github.com/krevetkqqq/iot-botnet-anatomy/blob/main/README.en.md))
 - **[pwnbox-macos](https://github.com/krevetkqqq/pwnbox-macos)** — стенд для запуска и отладки x86-64 ELF на Apple Silicon
 - **[wazuh-writeups](https://github.com/krevetkqqq/wazuh-writeups)** — разборы алертов Wazuh: [5710, вход под несуществующим пользователем](https://github.com/krevetkqqq/wazuh-writeups/blob/main/5710-invalid-user.md)
 
