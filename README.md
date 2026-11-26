@@ -16,6 +16,7 @@
   и MITRE-маппинг. Рядом — 18 лабораторий с PoC по CVE из этой кампании
   ([RU](https://github.com/krevetkqqq/iot-botnet-anatomy) ·
   [EN](https://github.com/krevetkqqq/iot-botnet-anatomy/blob/main/README.en.md))
+- **[lite-kit](https://github.com/krevetkqqq/lite-kit)** — стенд для получения ADB/root на своей Яндекс Станции (Windows · Linux · macOS): подмена ответа `/get_sync_info` через собственные DNS + HTTPS
 - **[pwnbox-macos](https://github.com/krevetkqqq/pwnbox-macos)** — стенд для запуска и отладки x86-64 ELF на Apple Silicon
 - **[wazuh-writeups](https://github.com/krevetkqqq/wazuh-writeups)** — разборы алертов Wazuh: [5710, вход под несуществующим пользователем](https://github.com/krevetkqqq/wazuh-writeups/blob/main/5710-invalid-user.md)
 
@@ -26,4 +27,4 @@ Linux, Python, Burp Suite, nmap, Wireshark, Docker, C#.
 Направления: web (access control, бизнес-логика), OSINT и форензика,
 Linux-инфраструктура (nginx, systemd, Docker, firewalld).
 
-Telegram: [@krevetkqqq](https://t.me/krevetkqqq) — открыт к стажировкам и part-time удалённо.
+Telegram: [@krevetkqqq](https://t.me/krevetkqqq) — открыт к удалённой работе: аудит ИБ и тестирование на проникновение.
